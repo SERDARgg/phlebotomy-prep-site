@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Phlebotomy Prep: NHA CPT</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #0f172a; background: #f4f7fa; margin: 0; padding: 24px; }
+    main { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid #dce5ee; border-radius: 16px; padding: 32px; }
+    h1 { margin-top: 0; color: #062530; }
+    h2 { margin-top: 24px; color: #0e7490; font-size: 1.1rem; }
+    p, li { color: #334155; font-size: 0.96rem; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 20px; }
+    .nav { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 0.9rem; }
+    a { color: #0e7490; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> Phlebotomy Prep: NHA CPT (<code>com.medready.phlebotomy</code>)<br />
+    <strong>Last updated:</strong> December 19, 2026</p>
+
+    <p>This Privacy Policy explains how <strong>[FULL_NAME]</strong> ("we", "our", or "us") handles information when you use <strong>Phlebotomy Prep: NHA CPT</strong> ("the App").</p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>The App does not require account registration and operates primarily offline. Your optional first name, exam track selection, target readiness score, daily question goal, quiz attempts, bookmarked questions, and reminder schedule are stored locally on your device using an on-device SQLite database. We do not operate a backend server that collects or stores your study data.</p>
+
+    <h2>2. Local Notifications</h2>
+    <p>If you grant notification permission, the App schedules daily study reminders locally on your device. No notification content or token is sent to our servers. You can disable reminders at any time in your device settings.</p>
+
+    <h2>3. In-App Purchases &amp; Subscription Management</h2>
+    <p>Payments are processed directly by the <strong>Apple App Store</strong> or <strong>Google Play</strong>. We do not receive or store your credit card or banking details.</p>
+    <p>We use <strong>RevenueCat</strong> (RevenueCat, Inc.) solely to validate purchase receipts, manage entitlements ("Pro" access), and support "Restore Purchases" across app reinstalls. RevenueCat processes an anonymous App User ID, basic platform/storefront metadata, and transaction/purchase status. RevenueCat Privacy Policy: <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">https://www.revenuecat.com/privacy/</a>.</p>
+
+    <h2>4. No Advertising or Tracking</h2>
+    <p>The App contains no third-party advertisements, does not track you across other apps or websites, and does not sell, rent, or trade personal information.</p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>You can clear your study history at any time via <strong>Settings → Reset Study Progress</strong>. Uninstalling the App removes all locally stored study data from your device. For inquiries regarding anonymous purchase records, contact us using the email below.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The App is intended for adult and student phlebotomy certification candidates and is not directed to children under 13. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised effective date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>Email: <a href="mailto:srdr.developer@gmail.com">srdr.developer@gmail.com</a></p>
+
+    <div class="nav">
+      <a href="index.html">Home</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms of Use</a>
+    </div>
+  </main>
+</body>
+</html>
